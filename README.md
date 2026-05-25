@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Karansinh Solanki — a passionate multi-domain tech enthusiast focused on building digital solutions, analyzing data, and solving real-world problems through technology.<br><br>I work across multiple fields including:<br><br>🐍 Python Development<br>📊 Data Analytics & Visualization<br>🌐 Web Development<br>🏢 SAP Consulting<br>📈 Political Strategy & Organization<br><br>I enjoy creating projects that combine automation, analytics, and modern web technologies. I’m continuously learning and exploring new technologies to improve my skills and deliver impactful solutions.
+Hi, I'm Karansinh Solanki — a passionate multi-domain tech enthusiast focused on building digital solutions, analyzing data, and solving real-world problems through technology.<br><br>I work across multiple fields including:<br><br>🐍 Python Development<br>📊 Data Analytics & Visualization<br>🌐 Web Development<br>🏢 SAP Consulting<br>📈 Political Strategy & Organization<br><br>I enjoy creating projects that combine automation, analytics, and modern web technologies. I am continuously learning and exploring new technologies to improve my skills and deliver impactful solutions.
 
 
 ## 🌐 Socials:
